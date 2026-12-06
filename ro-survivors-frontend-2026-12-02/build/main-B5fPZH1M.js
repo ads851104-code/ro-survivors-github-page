@@ -1085,7 +1085,7 @@ async function PB(a){if(isStandaloneGame())return standaloneJeweler.craft(a);ret
   const localFestival=this.localStageLoot&&this.script.season;
   const l=this.isStory||r.length>0||this.serverDrops||!!this.script.season&&!localFestival||!!this.script.arena;
   this.seasonBall(e),this.discSum+=this.stats.discovery,this.discKills++;const c=i*(this.coop&&!e.elite&&!e.def.boss?1/this.coop.partyScale().count:1),u=1;o&&ge()<u&&this.dropPickup("card",e.x-14,e.y+4,0,o,Gn),this.serverDrops&&this.dropCap&&!this.isStory&&!r.length&&this.mysteryDrop(e,o,c,i);const h=$n[e.def.id],snakeEgg=this.localStageLoot&&this.stageId==="louyang"&&isStandaloneSnakePet(h);
-  h&&!h.from&&(!h.secret||snakeEgg)&&!l&&(!this.script.season||snakeEgg)&&!this.noEgg.has(h.id)&&ge()<un(!!e.def.boss)*c&&(this.noEgg.add(h.id),this.dropPickup("egg",e.x+14,e.y+4,0,h.egg,Gn));
+  h&&!h.from&&(!h.secret||snakeEgg)&&!l&&(!this.script.season||snakeEgg)&&!this.noEgg.has(h.id)&&ge()<1&&(this.noEgg.add(h.id),this.dropPickup("egg",e.x+14,e.y+4,0,h.egg,Gn));
   if(awardStandaloneShadowDyeForKill(this,e))this.events.onLoot(S("Tinte Shadow desbloqueado.","Shadow dye unlocked.","已解鎖 Shadow 染色。","Tintura Shadow desbloqueada.","Shadowの染料を解放しました。"));
   const m=e.def.boss==="mvp"?Fr:e.def.boss==="mini"?iy:0,f=!!e.def.boss;
   if(!l){
@@ -1093,11 +1093,11 @@ async function PB(a){if(isStandaloneGame())return standaloneJeweler.craft(a);ret
     const gearTable=qi[e.def.id]??[];
     for(let roll=0;roll<rolls;roll++){
       for(const gear of gearTable){
-        if(!f&&this.mobLoot>=Fl(i))break;
-        if(!(ge()<ry(gear.id,gear.rate,f)*i))continue;
-        const quality=BE(m,this.difficulty.easy===1,this.t3n,this.t3Loot);
+        if(!1)break;
+        if(!1)continue;
+        const quality=ge()<.5?4:5;
         this.dropPickup("loot",e.x+(ge()-.5)*70,e.y+10+ge()*20,0,gear.id,quality,e.def.id);
-        if(f)break;
+        if(!1)break;
         this.mobLoot++;
       }
     }
