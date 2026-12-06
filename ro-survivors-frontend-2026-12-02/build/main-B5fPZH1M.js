@@ -1093,11 +1093,11 @@ async function PB(a){if(isStandaloneGame())return standaloneJeweler.craft(a);ret
     const gearTable=qi[e.def.id]??[];
     for(let roll=0;roll<rolls;roll++){
       for(const gear of gearTable){
-        if(!1)break;
-        if(!1)continue;
+        if(!f&&this.mobLoot>=Fl(i))break;
+        if(!(ge()<ry(gear.id,gear.rate,f)*i))continue;
         const quality=ge()<.5?4:5;
         this.dropPickup("loot",e.x+(ge()-.5)*70,e.y+10+ge()*20,0,gear.id,quality,e.def.id);
-        if(!1)break;
+        if(f)break;
         this.mobLoot++;
       }
     }
